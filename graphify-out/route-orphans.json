@@ -365,6 +365,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/tenant/baselines/template.jsx",
+    "route": "ListManagedBaselineRecommendations",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/tenant/gdap-management/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -430,6 +435,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/tenant/tools/domain-migration/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/tenant/tools/geoiplookup/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -461,6 +471,11 @@
   },
   {
     "file": "CIPP/frontend/src/pages/tenant/reports/custom-test-report/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/tenant/reports/cyber-insurance/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -576,6 +591,11 @@
   },
   {
     "file": "CIPP/frontend/src/pages/tenant/baselines/alignment/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/tenant/baselines/managed/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -796,6 +816,11 @@
   },
   {
     "file": "CIPP/frontend/src/pages/security/reports/mde-onboarding/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/security/defender/devices/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -1390,6 +1415,31 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineGuide.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineRecommendations.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineRecommendations.jsx",
+    "route": "ListManagedBaselineRecommendations",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineRequestDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineSyncPreview.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippCards/CippBecTriageHeader.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1441,6 +1491,11 @@
   },
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippAddContactDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippAddDefenderIndicatorDrawer.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -1531,6 +1586,11 @@
   },
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippAppPackageFields.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippAppPackageStorageUsage.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -2185,6 +2245,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippSettings/CippAppPackageStorageSettings.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippSettings/CippAppServiceDomains.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -2416,6 +2481,21 @@
   },
   {
     "file": "CIPP/frontend/src/components/CippWizard/CippWizardOffboarding.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippWizard/CippWizardOnboardingAddUser.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippWizard/CippWizardOnboardingReentitle.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippWizard/CippWizardOnboardingScan.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
