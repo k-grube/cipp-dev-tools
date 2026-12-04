@@ -67,8 +67,13 @@ if ($blocked) {
 
 $frontendPath = Join-Path $cipp 'frontend'
 $enc = { param($s) [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($s)) }
-# --mutex network serializes this install against the frontend tab's
-$storybookCommand = 'try { yarn install --network-timeout 500000 --mutex network; yarn storybook } catch { Write-Error $_.Exception.Message } finally { Read-Host "Press Enter to exit" }'
+# install once up front: upstream's frontend tab runs yarn install without --mutex, so a
+# second concurrent install in the storybook tab races it into the same yarn cache entry
+# (ENOTEMPTY rmdir). after this both tab installs are no-ops
+Push-Location $frontendPath
+try { yarn install --network-timeout 500000 } finally { Pop-Location }
+if ($LASTEXITCODE -ne 0) { throw "yarn install failed with exit code $LASTEXITCODE" }
+$storybookCommand = 'try { yarn storybook } catch { Write-Error $_.Exception.Message } finally { Read-Host "Press Enter to exit" }'
 
 $override = Join-Path $root 'docker-compose.override.yml'
 if (-not (Test-Path $override)) {
