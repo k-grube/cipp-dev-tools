@@ -1295,7 +1295,17 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/cipp/settings/mail-providers/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/cipp/settings/password-config/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/cipp/settings/user-defaults/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -1415,6 +1425,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineDetails.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineGuide.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1427,6 +1442,11 @@
   {
     "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineRecommendations.jsx",
     "route": "ListManagedBaselineRecommendations",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippManagedBaselineRequestDetails.jsx",
+    "route": "ApiCall",
     "missing": "backend node"
   },
   {
@@ -1700,6 +1720,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippComponents/CippConnectorDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippComponents/CippCustomVariables.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1967,11 +1992,6 @@
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippSettingsSideBar.jsx",
     "route": "ApiCall",
-    "missing": "backend node"
-  },
-  {
-    "file": "CIPP/frontend/src/components/CippComponents/CippSettingsSideBar.jsx",
-    "route": "me",
     "missing": "backend node"
   },
   {
@@ -2315,6 +2335,16 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippSettings/CippMailProviderSettings.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippSettings/CippOrgBookmarkSettings.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippSettings/CippPasswordSettings.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -2355,7 +2385,17 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippSettings/CippUserDefaultsSettings.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippSettings/CippUserManagement.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippSettings/CippUserSettingsFields.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
