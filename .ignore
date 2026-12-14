@@ -1,0 +1,4 @@
+# ripgrep/VS Code search only (git ignores this file): re-include the nested clones
+!CIPP/
+!Craft/
+!CIPPAPIModule/
