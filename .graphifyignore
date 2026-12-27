@@ -19,3 +19,5 @@
 /CIPP/backend/Modules/PassPushPosh
 /CIPP/backend/Modules/HuduAPI
 /CIPP/backend/Modules/DNSHealth
+# local CIS benchmark extract, licence forbids hosting it (graph output is committed)
+/spec/cis-m365-v7

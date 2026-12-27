@@ -9,6 +9,7 @@ DOC_EXCLUDE_SUBSTRINGS = (
     'CIPPTests',
     'LICENSE', 'license.md', 'CLA.md',
     'words.txt', 'robots.txt', 'version_latest.txt',
+    'MaliciousHostLists', 'DocsPublishedPages.txt',
     'CHANGELOG.md', 'about_ModuleBuilder',
     '.redocly.lint-ignore',
 )
