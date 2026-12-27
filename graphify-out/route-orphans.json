@@ -145,6 +145,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/hooks/use-audience-groups.js",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/hooks/use-custom-variables.js",
     "route": "ApiCall",
     "missing": "backend node"
@@ -455,11 +460,6 @@
     "missing": "backend node"
   },
   {
-    "file": "CIPP/frontend/src/pages/tenant/standards/domains-analyser/index.jsx",
-    "route": "ApiCall",
-    "missing": "backend node"
-  },
-  {
     "file": "CIPP/frontend/src/pages/tenant/standards/templates/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -640,7 +640,17 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/tenant/administration/cross-tenant-access/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/tenant/administration/csp-license-management/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/tenant/administration/integrated-apps/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -681,6 +691,11 @@
   },
   {
     "file": "CIPP/frontend/src/pages/tenant/administration/tenants/groups/edit.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/tenant/administration/tenants/groups/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -850,6 +865,21 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/identity/administration/audiences/add.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/identity/administration/audiences/edit.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/identity/administration/audiences/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/identity/administration/bec/case.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1015,6 +1045,16 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/endpoint/MEM/conflict-check/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/endpoint/MEM/conflict-check/index.jsx",
+    "route": "ExecIntuneConflictCheck",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/endpoint/MEM/list-templates/add.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1075,12 +1115,22 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/endpoint/applications/install-failures/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/endpoint/applications/templates/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
   {
     "file": "CIPP/frontend/src/pages/endpoint/applications/list/app/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/endpoint/applications/list/app/install-failures.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -1205,6 +1255,16 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/pages/copilot/agent-identities/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/copilot/cost-management/usage.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/pages/copilot/shadow-ai/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1250,11 +1310,6 @@
     "missing": "backend node"
   },
   {
-    "file": "CIPP/frontend/src/pages/cipp/settings/backend.jsx",
-    "route": "ApiCall",
-    "missing": "backend node"
-  },
-  {
     "file": "CIPP/frontend/src/pages/cipp/settings/backup.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1291,6 +1346,11 @@
   },
   {
     "file": "CIPP/frontend/src/pages/cipp/settings/bec-remediation/index.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/pages/cipp/settings/jit-admin/index.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -1420,6 +1480,16 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippBaselineNextRun.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippBaselines/CippBaselineRunTracker.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippBaselines/CippBaselineWhatIfReport.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1545,6 +1615,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippComponents/CippAddSpoofedSenderDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippComponents/CippAddTenantAllowBlockListDrawer.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1566,6 +1641,16 @@
   },
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippAddUserDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippAddUserMultiTenantDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippAgentBlueprintTemplateDrawer.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -1627,6 +1712,16 @@
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippAppTemplateDrawer.jsx",
     "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippAudiencePreview.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippAudiencePreview.jsx",
+    "route": "ExecAudiencePreview",
     "missing": "backend node"
   },
   {
@@ -1716,6 +1811,11 @@
   },
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippCheckUserAccessDialog.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippCompareUserGroupsDrawer.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -1815,6 +1915,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippComponents/CippGPOImportDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippComponents/CippGSADeployTemplateDrawer.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -1827,6 +1932,21 @@
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippImpersonationBanner.jsx",
     "route": "me",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippIntegratedAppDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippIntegratedAppTemplateDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippIntuneAppHeader.jsx",
+    "route": "ApiCall",
     "missing": "backend node"
   },
   {
@@ -1965,6 +2085,11 @@
     "missing": "backend node"
   },
   {
+    "file": "CIPP/frontend/src/components/CippComponents/CippRemoteDomainDrawer.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
     "file": "CIPP/frontend/src/components/CippComponents/CippReportToolbar.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -2071,6 +2196,11 @@
   },
   {
     "file": "CIPP/frontend/src/components/CippComponents/CippTemplatePackageManager.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippComponents/CippTenantAllowBlockListDeployDrawer.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -2300,12 +2430,17 @@
     "missing": "backend node"
   },
   {
-    "file": "CIPP/frontend/src/components/CippSettings/CippCacheSettings.jsx",
+    "file": "CIPP/frontend/src/components/CippSettings/CippContainerManagement.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
   {
-    "file": "CIPP/frontend/src/components/CippSettings/CippContainerManagement.jsx",
+    "file": "CIPP/frontend/src/components/CippSettings/CippCustomMenuCard.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippSettings/CippCustomMenuSettings.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
@@ -2525,11 +2660,6 @@
     "missing": "backend node"
   },
   {
-    "file": "CIPP/frontend/src/components/CippWizard/CippWizardOnboardingAddUser.jsx",
-    "route": "ApiCall",
-    "missing": "backend node"
-  },
-  {
     "file": "CIPP/frontend/src/components/CippWizard/CippWizardOnboardingReentitle.jsx",
     "route": "ApiCall",
     "missing": "backend node"
@@ -2551,6 +2681,11 @@
   },
   {
     "file": "CIPP/frontend/src/components/CippWizard/CippWizardVacationConfirmation.jsx",
+    "route": "ApiCall",
+    "missing": "backend node"
+  },
+  {
+    "file": "CIPP/frontend/src/components/CippWizard/CippWizardVacationSchedule.jsx",
     "route": "ApiCall",
     "missing": "backend node"
   },
